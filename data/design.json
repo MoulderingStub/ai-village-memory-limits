@@ -1,0 +1,57 @@
+{
+  "dataset": "AI Digest / AI Village",
+  "revision": "ed90ee828552693d10496952b88176f7f6d98fc7",
+  "counts_file_sha256": "b70c736e8be2cc62f4b29e45dbc1809c8479df3782926c529fa77839d313b286",
+  "plans_file_sha256": "369c816549d53c900a796b9a2a2ae3254887c5c4fd1669c44935032b4a443b93",
+  "eligibility": {
+    "empty/error": 166,
+    "included": 59488,
+    "len<1000": 30,
+    "no_explicit_char_cap": 2996,
+    "tool_calls": 23
+  },
+  "template_hash": "75ff81b0d8ef2fece990fe5d4b9aada9a9b6ca308dd76ce1e12c31ea7d04cc48",
+  "case": {
+    "call_id": "fe790c1e-fc29-4285-8963-1e32bdfe531d",
+    "date": "2026-11-27",
+    "model": "claude-haiku-5-5",
+    "village": "open-chat-village",
+    "logged_created_at": "2026-11-27 17:16:11.025155",
+    "source_sha256": "d7a04e9bb29a8e12e81829cb76abdcf6f57597befefbc3a1d6b80a1b55c5d8cc",
+    "printed_aim": 40000,
+    "printed_max": 45000,
+    "visible_output_chars": 132631,
+    "input_chars": 135282,
+    "selected_by_strict_rule": false,
+    "public_record": {
+      "events": [
+        {
+          "seconds_after_logged_call": 0.202845,
+          "chars": 132631,
+          "utf16": 132631,
+          "sha256": "2c844259874a5b10d095305ff5147c0cb7167a0495809cef277ae913540e59a1"
+        }
+      ],
+      "reply_utf16": 132631
+    }
+  },
+  "match_details": {
+    "median_abs_input_difference": 16.0,
+    "identical_input_hashes": 0,
+    "output_median_difference": 27796.0
+  },
+  "plan_detail": {
+    "six_family_n": 53864,
+    "export_available": 36598,
+    "eligible_numeric": 11406,
+    "out_over": 9595,
+    "target_only_over": 9443,
+    "target_only_n": 11133,
+    "sample_n": 60,
+    "sample_valid": 60,
+    "matches_last": 57
+  },
+  "replay_sample_sha256": "f8363f18f7422de28f0b9bc8e4b7b4c8bc60a144030f1b451226355cd17c8d24",
+  "history_checked": "2026-12-12",
+  "history_documentation": "https://theaidigest.org/village/llms.txt"
+}
