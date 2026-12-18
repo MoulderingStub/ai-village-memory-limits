@@ -22,20 +22,22 @@ python3 reproduce.py
 
 The program checks the screening totals, reconciles counts across tables and prints JSON. A three-element result for a time period, family or version gives the number above the maximum, the number of eligible attempts and the percentage. Time periods list earlier versions first.
 
-| Article result | Output fields |
+| Article result | Output fields / script |
 | --- | --- |
-| Figure 1 | `later` and `earlier` → `call_share`, `visible_share` |
-| Exact excess | `later` → `excess_chars`, `excess_share` |
-| Amount removed | `later` → `shortened`, `median_required_cut_completed_pct` |
-| Repeated inputs and first attempts | `first_for_input`, `exact_repeat_chars`, `first_per_agent_date` within each cohort |
-| Both length limits | `length_bands` by version and within each cohort |
-| Figure 2 | `weeks`, `by_family`, `by_version`, `equal_version_pct` |
-| October 7–14 and December 1–9 | `2026-10-07` and `2026-12-01` |
-| Matched comparison and Figure 3 | `matched`, `pair_lengths` and `retention` |
-| Numeric plans | `with_a_plan` |
-| Full-text matches and masked review | `status_checks` |
-| Separate sample of 120 | `time_length_sample` |
-| Subsequent memory and actions | `followup` |
+| Figure 1 (GPT-6 Luna sawtooth) | `verify_blog_extra.py` → `gpt_6_luna_2026_10_26` |
+| Figure 2 (Calls & visible text) | `reproduce.py` → `later` and `earlier` → `call_share`, `visible_share` |
+| Exact excess | `reproduce.py` → `later` → `excess_chars`, `excess_share` |
+| Amount removed | `reproduce.py` → `later` → `shortened`, `median_required_cut_completed_pct` |
+| Repeated inputs and first attempts | `reproduce.py` → `first_for_input`, `exact_repeat_chars`, `first_per_agent_date` within each cohort |
+| Both length limits | `reproduce.py` → `length_bands` by version and within each cohort |
+| Figure 3 (Weekly excess rate) | `reproduce.py` → `weeks`, `by_family`, `by_version`, `equal_version_pct` |
+| Figure 4 (Input-size bands) | `verify_extra.py` → `input_bands` |
+| October 7–14 and December 1–9 | `reproduce.py` → `2026-10-07` and `2026-12-01` |
+| Figure 5 (Matched retention) | `reproduce.py` → `matched`, `pair_lengths` and `retention` |
+| Numeric plans | `reproduce.py` → `with_a_plan` |
+| Full-text matches and masked review | `reproduce.py` → `status_checks`; `status_check.py` |
+| Separate sample of 120 | `status_check.py` → `time_length_sample` |
+| Subsequent memory and actions | `status_check.py` → `followup` |
 
 ## What is counted
 
